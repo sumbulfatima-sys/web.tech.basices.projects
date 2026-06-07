@@ -1,0 +1,32 @@
+while True:
+    message = input("you: ")
+    
+    if message == "hello":
+        print("chatbot: hi there!")
+    elif message == "how are you?":
+        print("chatbot: I'm doing well, thank you!")
+    elif message == "what's your name?":
+        print("chatbot: I'm a chatbot, I don't have a name.")
+    elif message == "what can you do?":
+        print("chatbot: I can chat with you and answer simple questions.")
+    elif message == "what's the weather like?":
+        print("chatbot: I'm sorry, I don't have access to weather information.")
+    elif message == "what's the time?":
+        print("chatbot: I'm sorry, I don't have access to the current time.")
+    elif message == "what's your favorite color?":
+        print("chatbot: I don't have a favorite color, I'm just a program.")
+    elif message == "what's your favorite food?":
+        print("chatbot: I don't have a favorite food, I'm just a program.")
+    elif message == "what's your favorite movie?":
+        print("chatbot: I don't have a favorite movie, I'm just a program.")
+    elif message == "what's your favorite book?":
+        print("chatbot: I don't have a favorite book, I'm just a program.")
+    elif message == "what's your favorite music?":
+        print("chatbot: I don't have a favorite music, I'm just a program.")
+    elif message == "what's your favorite sport?":
+        print("chatbot: I don't have a favorite sport, I'm just a program.")
+    elif message == "bye":
+        print("chatbot: goodbye!")
+        break
+    else:
+        print("chatbot: sorry, I don't understand.")
